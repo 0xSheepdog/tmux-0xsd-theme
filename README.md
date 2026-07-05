@@ -6,7 +6,28 @@ Structural re-write of my 0xsd-tmux-theme. More modular and adaptable. TPM compa
 
 ## Requirements
 
-TBD
+- **tmux >= 2.9** — the theme uses the merged `*-style` options that replaced
+  the older `*-fg`/`*-bg`/`*-attr` options removed in tmux 2.9.
+- **A Nerd Font** (patched font) — the default Powerline variant renders an
+  OS/distro icon from the Nerd Fonts "Font Logos" set in the hostname
+  segment. Set `@0xsd_no_patched_font 1` to use the plain-text variant
+  instead, which has no font dependency.
+
+## Configuration
+
+Segment layout for the Powerline (default) variant is controlled by two
+comma-separated, ordered tmux options:
+
+```tmux
+set -g @0xsd_segments_left  "hostname,session"
+set -g @0xsd_segments_right "day,time,loadavg"
+```
+
+Available segment names: `session`, `hostname`, `day`, `time`, `loadavg`.
+List only the segments you want, in the order you want them displayed;
+unknown names are skipped. The values above are the defaults. This option
+is ignored by the `@0xsd_no_patched_font 1` plain-text variant, which keeps
+its fixed layout.
 
 ## Installation
 
