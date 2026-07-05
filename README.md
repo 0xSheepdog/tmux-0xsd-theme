@@ -44,7 +44,7 @@ its fixed layout.
 1. Clone repo to local machine:
 
   git clone https://github.com/0xSheepdog/tmux-0xsd-theme \
-    ~/.config/tmux/themes/0xsd-tmux-theme
+    ~/.config/tmux/themes/tmux-0xsd-theme
 
 2. Add this line to the bottom of your `~/.tmux.conf`:
 
